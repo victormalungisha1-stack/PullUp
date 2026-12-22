@@ -1,0 +1,6 @@
+{
+  "name": "Pull Up",
+  "description": "Universal registration and form creation platform with a live visual Creator Studio, Smart Actions, QR sharing, and centralized response management.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
